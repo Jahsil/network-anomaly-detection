@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Dataset files (download separately)
+data/*.csv
+data/*.zip
+
+# Model outputs
+*.keras
+*.h5
+models/
+outputs/
+
+
+.dS_Store
