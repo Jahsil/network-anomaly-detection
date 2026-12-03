@@ -9,7 +9,7 @@ venv/
 .ipynb_checkpoints/
 
 # Dataset files (download separately)
-data/*.csv
+# data/*.csv
 data/*.zip
 
 # Model outputs
